@@ -19,5 +19,13 @@ DSF-Monitor will output the following msg structure every time it receives an up
  - **msg.payload.patchModel**  
  - **msg.payload.prevModel**  
 
-### msg.payload.fullModel
+The combination of objects provides, the complete current state of the *machine*; - what changed with the *machine*; - and what the previous *machine* state was.
 
+### msg.payload.fullModel
+This object always holds a copy of the full *Machine Model* which is always up-to date with the latest information. 
+
+### msg.payload.pacthModel
+Contains the latest changes to the *Machine Model* sent by DSF. It is only a fragment of the full *Machine Model* containing the data that has changed. The patchModel has already been merged into the fullModel object.
+
+### msg.payload.prevModel
+This object holds the last version of the fullModel prior to receiving the latest update from DSF. It is provided to enable comparative functions within your flows.
