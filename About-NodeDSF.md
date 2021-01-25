@@ -14,9 +14,9 @@ If you install Node-Red on the same r-pi as DSF you will also gain access to the
 
 ## How it works
 
-When installed on a SBC DSF allows external programs to connect and receive information updates when the *Machine* changes its state. DSF defines anything connected with a control board a *Machine*, and constructs a [Machine Model](https://duet3d.dozuki.com/Wiki/Object_Model_of_RepRapFirmware) representing the current state of the entire *Machine* and its associated components. 
+When installed on an SBC, DSF allows external programs to connect and receive information updates when the *Machine* changes its state. DSF defines anything connected with a control board a *Machine*, and constructs a [Machine Model](https://duet3d.dozuki.com/Wiki/Object_Model_of_RepRapFirmware) representing the current state of the entire *Machine* and its associated components. 
 
-When NodeDSF establishes a connection to DSF it receives a full copy of the current *Machine Model*, and then receives patches to the *Machine Model* every time DSF processes a change. Patch updates are fragments of the *Machine Model* containing only the changed or updated data. NodeDSF receives these patches and updates the full Machine Model it holds in memory.  This data is then made available for use by any other node in Node-Red.
+When NodeDSF establishes a connection to DSF it receives a full copy of the current *Machine Model*, followed by _patches_ to the *Machine Model* each time DSF registers a change. Patch updates are fragments of the *Machine Model* containing only the changed or updated data. NodeDSF receives these patches and updates the full Machine Model it holds in memory.  This data is then made available for use by any other nodes in Node-Red.
 
 To compliment its primary function, NodeDSF provides a set of additional nodes to allow the user to take full advantage of the data provided by DSF. Refer to the [Nodes wiki page](https://github.com/MintyTrebor/NodeDSF/wiki/The-Nodes) to learn how each NodeDSF node works. 
 
