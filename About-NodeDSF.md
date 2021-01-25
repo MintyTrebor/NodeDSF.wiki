@@ -19,3 +19,5 @@ When installed on a SBC DSF allows external programs to connect and receive info
 When NodeDSF establishes a connection to DSF it receives a full copy of the current *Machine Model*, and then receives patches to the *Machine Model* every time DSF processes a change. Patch updates are fragments of the *Machine Model* containing only the changed or updated data. NodeDSF receives these patches and updates the full Machine Model it holds in memory.  This data is then made available for use by any other node in Node-Red.
 
 To compliment its primary function, NodeDSF provides a set of additional nodes to allow the user to take full advantage of the data provided by DSF. Refer to the Nodes wiki page to learn how each NodeDSF node works. 
+
+![](https://github.com/MintyTrebor/NodeDSF/blob/main/images/NodeDSF.jpg)
