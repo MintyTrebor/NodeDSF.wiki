@@ -1,12 +1,12 @@
-Welcome  
-About NodeDSF  
-Requirements  
+[Welcome](https://github.com/MintyTrebor/NodeDSF/wiki)  
+[About NodeDSF](https://github.com/MintyTrebor/NodeDSF/wiki/About-NodeDSF)  
+[Requirements](https://github.com/MintyTrebor/NodeDSF/wiki/Requirements)  
 Installation
 * Nodes  
 * DWC Plugin  
 
-Nodes
-* DSF-Monitor  
+[The Nodes](https://github.com/MintyTrebor/NodeDSF/wiki/The-Nodes)
+* [DSF-Monitor](https://github.com/MintyTrebor/NodeDSF/wiki/Node:-DSF-Monitor)  
 * DSF-Event  
 * DSF-Intercept  
 * DSF-Command  
