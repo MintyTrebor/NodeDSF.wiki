@@ -9,7 +9,7 @@ Typically only one DSF-Monitor node is required for each *Machine*, when used in
 Other than a name, Node-DSF has only one parameter:  
 **DSF SBC IP**. Change this to the IP address of the SBC running DSF. If you have installed Node-Red on the same SBC as DSF you may use `localhost`.   
 
-![DSF-Monitor Parameters](%5BDSF-Monitor%20Parameters%5D%28https://github.com/MintyTrebor/NodeDSF/blob/main/images/DSF%20Monitor_Parameters.png%29)
+![DSF-Monitor Parameters](https://github.com/MintyTrebor/NodeDSF/blob/main/images/DSF%20Monitor_Parameters.png)
   
 It is recommended to connect the output of DSF-Monitor to a Link-Out node (to allow multiple flows to receive the output) , and a Debug Node to help you review & navigate the *Machine Model*.
 ![Recommended Deployment](https://github.com/MintyTrebor/NodeDSF/blob/main/images/DSF%20Monitor_Recommended_Use2.png)
