@@ -1,4 +1,4 @@
-The following commands will install Node-Red using the recommend settings on a raspberry pi running Raspbian. You must be in your home folder (eg. `/home/pi/`) before running these commands.
+The following commands will install Node-Red using the recommend settings on a raspberry pi running Raspbian. You must be in your home folder (eg. `/home/pi/`) before running these commands. These instructions are offered as a guide - if you have installation issues with node-red please refer to [the node-red website](https://nodered.org/) for support.
 ```
 bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)
 ```
@@ -44,5 +44,3 @@ Navigate to :
     http://[YOUR-SBC-IP]:1880
 
 to access your new node-red!
-
-> TBD: Add a uiBuilder node and add packages vue & bootstrap-vue.
