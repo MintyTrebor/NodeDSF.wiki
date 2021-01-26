@@ -8,9 +8,9 @@ If you do not already have Node-Red installed consider the following before depl
  
 
 ### Considerations for installing Node-Red on the SBC running DSF
-The setup used for testing and development was a R-Pi4 (8gb). Before deploying Node-Red, the R-Pi was running the necessary software to run the Duet Software Framework & Web Control, plus 2 USB webcams @15fps running with Motion/MotionEye. 
+The setup used for testing and development was a R-Pi4 (8gb). Before deploying Node-Red, the R-Pi was running the necessary software to run the Duet Software Framework & Web Control (+ 3D Printer connection), plus 2 USB webcams @15fps running with Motion/MotionEye. 
   
-Running the `top` command showed that the R-Pi was using ~50% cpu with 7.2GB of free ram when the printer was idle. During a print this changed to (TBC).
+Running the `top` command showed that the R-Pi was using ~50% cpu with 7.2GB of free ram when the 3D Printer was idle. During a print this changed to (TBC).
   
 After installing Node-Red CPU usage increased to around ~53% with 7.1GB of free ram when the printer was idle. During a print this changed to (TBC).
 
