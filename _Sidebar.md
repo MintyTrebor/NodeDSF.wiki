@@ -8,7 +8,7 @@
 
 [The Nodes](https://github.com/MintyTrebor/NodeDSF/wiki/The-Nodes)
 * [DSF-Monitor](https://github.com/MintyTrebor/NodeDSF/wiki/Node:-DSF-Monitor)  
-* DSF-Event  
+* [DSF-Event](https://github.com/MintyTrebor/NodeDSF/wiki/DSF-Event)  
 * DSF-Intercept  
 * DSF-Command  
 
