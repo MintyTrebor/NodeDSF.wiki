@@ -21,7 +21,7 @@ It is possible for Node-Red to automatically acknowledge receipt of the command 
 When both values match the node will trigger.  
 
 ## Input
-The node can optionally accept `msg.payload.cmdIdentifier` and `msg.payload.cmdCode` within the incoming msg object to "Model Input". If these values are set in the incoming msg object, they will override any values set in the configuration interface.  
+The node requires the `msg.payload.patchValue` in the incoming msg. The node can also optionally accept `msg.payload.cmdIdentifier` and `msg.payload.cmdCode` within the incoming msg object. If these values are set in the incoming msg object, they will override any values set in the configuration interface.  
 
 ## Output
 The node will pass through the original incoming msg object to the "Intercepted" output when triggered, with the following additional objects:  
