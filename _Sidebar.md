@@ -10,7 +10,7 @@
 * [DSF-Monitor](https://github.com/MintyTrebor/NodeDSF/wiki/Node:-DSF-Monitor)  
 * [DSF-Event](https://github.com/MintyTrebor/NodeDSF/wiki/DSF-Event)  
 * [DSF-Intercept](https://github.com/MintyTrebor/NodeDSF/wiki/DSF-Intercept)  
-* DSF-Command  
+* [DSF-Command](https://github.com/MintyTrebor/NodeDSF/wiki/DSF-Command)  
 
 Flows  
 * Plugin Flows  
