@@ -17,7 +17,7 @@ After installing Node-Red CPU usage increased to around ~53% with 7.1GB of free 
 You should validate your available resources on the SBC before implementing, as you do not want to compromise the performance of DSF by implementing Node-Red. Also take into consideration that each "flow" you create will consume ram & cpu resources.
 
 ### Considerations for Node-Red when not installed on the same SBC as DSF
-In this setup, NodeDSF will connect to DSF over your network, which will introduce latency into the communication between NodeDSF & DSF.
+In this setup, NodeDSF will connect to DSF over your network, which will introduce a small amount of latency into the communication between NodeDSF & DSF.
 
 The DSF communications protocol requires the receiver (NodeDSF) to acknowledge each information update it receives. DSF will not send further updates until the last update has been acknowledged. 
 
