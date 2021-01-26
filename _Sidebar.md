@@ -4,7 +4,7 @@
 [Installation](https://github.com/MintyTrebor/NodeDSF/wiki/Installation)
 * [Node-Red](https://github.com/MintyTrebor/NodeDSF/wiki/Installing-Node-Red)
 * Nodes  
-* DWC Plugin  
+* [DWC Plugin](https://github.com/MintyTrebor/NodeDSF/wiki/DWC-Plugin)  
 
 [The Nodes](https://github.com/MintyTrebor/NodeDSF/wiki/The-Nodes)
 * [DSF-Monitor](https://github.com/MintyTrebor/NodeDSF/wiki/Node:-DSF-Monitor)  
