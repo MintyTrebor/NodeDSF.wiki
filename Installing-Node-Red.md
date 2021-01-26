@@ -1,4 +1,4 @@
-The following commands will install Node-Red using the recommend settings on a raspberry pi. You must be in your home folder (eg. `/home/pi/`) before running these commands.
+The following commands will install Node-Red using the recommend settings on a raspberry pi running Raspbian. You must be in your home folder (eg. `/home/pi/`) before running these commands.
 ```
 bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)
 ```
