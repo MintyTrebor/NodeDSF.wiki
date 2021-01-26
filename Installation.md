@@ -21,7 +21,7 @@ In this setup, NodeDSF will connect to DSF over your network, which will introdu
 
 The DSF communications protocol requires the receiver (NodeDSF) to acknowledge each information update it receives. DSF will not send further updates until the last update has been acknowledged. 
 
-DSF can send tens of updates a second, so introducing any latency into the *send->acknowledge* cycle **may** result in an update being missed. 
+DSF can send tens of updates a second, so introducing any latency into the *send->acknowledge* cycle **may** result in an update being missed. (Although this behaviour has not been observed when testing NodeDSF over a network)
 
 
 ## NodeDSF DWC Plugin
