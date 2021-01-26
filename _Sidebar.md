@@ -1,5 +1,5 @@
 [Welcome](https://github.com/MintyTrebor/NodeDSF/wiki)  
-[About NodeDSF](https://github.com/MintyTrebor/NodeDSF/wiki/About-NodeDSF)  
+[About NodeDSF](https://github.com/MintyTrebor/NodeDSF/wiki/About)  
 [Requirements](https://github.com/MintyTrebor/NodeDSF/wiki/Requirements)  
 [Installation](https://github.com/MintyTrebor/NodeDSF/wiki/Installation)
 * [Node-Red](https://github.com/MintyTrebor/NodeDSF/wiki/Installing-Node-Red)
