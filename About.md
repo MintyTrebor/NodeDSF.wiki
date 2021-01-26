@@ -1,4 +1,4 @@
-NodeDSF is intended to be used to help tinkerers to build their own event based software extensions to the DSF. By using NodeDSF within node-red, a user can build simple or complex processes through an 'easy to learn' user interface. NodeDSF is not a turnkey plugin system, and whilst users can share the tools they develop, the recipient will always be required to make them work in their own specific environment.
+NodeDSF is intended to be used to help tinkerers to build their own event based software extensions to the DSF. By using NodeDSF within node-red, a user can build simple or complex processes through an 'easy to learn' user interface. NodeDSF **is not** a turn-key plugin system, and whilst users can share the tools they develop (as [flows](https://nodered.org/docs/tutorials/first-flow)), the recipient will always be required to make them work in their own specific environment.
 
 # About NodeDSF
 NodeDSF is comprised of two main components, a set of nodes for [Node-Red](https://nodered.org/), and a plugin for [Duet Web Control](https://duet3d.dozuki.com/c/DuetWebControl) (DWC).
