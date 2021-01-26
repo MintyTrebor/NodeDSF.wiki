@@ -17,4 +17,4 @@ Flows
 * Plugin Flows  
 * Example Flows  
 
-Help & Guidance
+[Help & Guidance](https://github.com/MintyTrebor/NodeDSF/wiki/Help-&-Guidance)
