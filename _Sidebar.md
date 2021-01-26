@@ -1,7 +1,7 @@
 [Welcome](https://github.com/MintyTrebor/NodeDSF/wiki)  
 [About NodeDSF](https://github.com/MintyTrebor/NodeDSF/wiki/About-NodeDSF)  
 [Requirements](https://github.com/MintyTrebor/NodeDSF/wiki/Requirements)  
-Installation
+[Installation](https://github.com/MintyTrebor/NodeDSF/wiki/Installation)
 * [Node-Red](https://github.com/MintyTrebor/NodeDSF/wiki/Installing-Node-Red)
 * Nodes  
 * DWC Plugin  
