@@ -5,13 +5,13 @@ NodeDSF is comprised of two main components, a set of nodes for [Node-Red](https
 
 NodeDSF is designed to enable connectivity between the [Duet Software Framework](https://github.com/Duet3D/DuetSoftwareFramework) and Node-red to allow users to create their own low-code event based programs, and optionally create simple GUI's which can be embedded within DWC via the NodeDSF plugin.
 
-Node-Red has hundreds of nodes available which allows you to extend the capabilities of your Printer/Machine. See the examples section to see a small collection of working Node-Red examples, including:
+Node-Red has hundreds of nodes available which can allow you to extend the capabilities of your Printer/Machine. See the examples section to see a small collection of working Node-Red examples, including:
 
  - Time-Lapse Video Creation
  - Alerts to email and smart devices.
  - Colour change notifications
 
-If you install Node-Red on the same r-pi as DSF you will also gain access to the GPIO through a set of nodes available to download through Node-Red; enabling a easy way to interface physical devices into your environment. For example - Additional sensors, or triggering external control boards (eg filament colour change systems).   
+If you install Node-Red on the same r-pi as DSF you will also gain access to the GPIO through a set of GPIO nodes (available to download through Node-Red); enabling a easy way to interface physical devices into your environment. For example - Additional sensors, or triggering external control boards (eg filament colour change systems).   
 
 
 ## How it works
