@@ -1,7 +1,7 @@
 # DSF-Intercept
 DSF-Intercept looks for specially constructed M291 Messages within the *Machine Model* sent from DSF. A user can embed these M291 messages in the g-code job files or macros which when matched in DSF-Intercept can be used to trigger events in node-red.  
 
-For example by adding an M291 command to the slicers 'colour change' g-code settings, DSF-Intercept can trigger an email to the user to come and action the colour change on the machine.  
+For example: By adding an M291 command to the slicers 'colour change' g-code settings, DSF-Intercept can trigger a flow to send an email to an individual to come and action the colour change on the machine.  
 
 The M291 command should be formatted as shown below:  
 
