@@ -1,8 +1,4 @@
-The following commands will install Node-Red using the recommend settings on a raspberry pi running Raspbian. You must be in your home folder (eg. `/home/pi/`) before running these commands. These instructions are offered as a guide - if you have installation issues with node-red please refer to [the node-red website](https://nodered.org/) for support.
-```
-bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)
-```
-Confirm the install and choose 'yes' when offered the choice of installing r-pi specific nodes.
+Please follow [these instructions](https://nodered.org/docs/getting-started/raspberrypi) from node-red (using the recommend settings on a r-pi running Raspbian - if installing on a r-pi). You must be in your home folder (eg. `/home/pi/`) before running these commands. The instructions below are offered as a guide - if you have installation issues with node-red or any of the additional nodes please refer to [the node-red website](https://nodered.org/) for support.
 
 Once installed enter the below commands to enable auto-start at boot, and to install some additional nodes which are useful for NodeDSF.
 ```
@@ -34,7 +30,8 @@ contextStorage: {
 	default    : { module: "memory" }
 },
 ```
-enter CTRL+X to save and exit (confirming overwrite).
+enter CTRL+X to save and exit (confirming overwrite).  
+
 Finally restart node-red
 ```
 sudo systemctl restart nodered
