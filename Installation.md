@@ -7,7 +7,7 @@ If you do not already have Node-Red installed consider the following before depl
  - NodeDSF should work on any Node-Red implementation providing it has network access to the SBC running DSF.
  
 
-### Considerations for installing Node-Red on the SBC running DSF
+### Considerations for installing Node-Red on the same SBC running DSF
 The setup used for testing and development is an R-Pi4 (8gb). Before deploying Node-Red, the R-Pi was running the necessary software to run the Duet Software Framework & Web Control (+ 3D Printer connection), plus 2 USB webcams @15fps running with Motion/MotionEye. 
   
 Running the `top` command showed that the R-Pi was using ~50% cpu with 7.2GB of free ram when the 3D Printer was idle.
@@ -15,7 +15,7 @@ After installing Node-Red CPU usage increased to around ~53% with 7.1GB of free 
 
 You should validate your available resources on the SBC before implementing, as you do not want to compromise the performance of DSF by implementing Node-Red. Also take into consideration that each active "flow" you create will consume ram & cpu resources whilst it is processing.
 
-### Considerations for Node-Red when not installed on the same SBC as DSF
+### Considerations for Node-Red when not installed on the DSF SBC
 In this setup, NodeDSF will connect to DSF over your network, which will introduce a small amount of latency into the communication between NodeDSF & DSF.
 
 The DSF communications protocol requires the receiver (NodeDSF) to acknowledge each information update it receives. DSF will not send further updates until the last update has been acknowledged. 
