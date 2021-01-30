@@ -6,7 +6,7 @@
  - Node-Red.
  - Duet Web Control (if using the optional DWC plugin)*.
   
-**Note**: *NodeDSF will not work for Duet implementations which do not include DSF on an SBC.  
+**Note**: NodeDSF will not work for Duet implementations which do not include DSF on an SBC.  
 
 *The NodeDSF DWC plugin should only be installed if you are installing node-red on the same SBC as DSF.
   
