@@ -18,4 +18,4 @@ Flows
 * Example Flows  
 
 [Help & Guidance](https://github.com/MintyTrebor/NodeDSF/wiki/Help-&-Guidance)
-* [Creating a flow](https://github.com/MintyTrebor/NodeDSF/wiki/Example---How-to-create-a-simple-alert-flow-with-the-dsfnodes-in-Node-Red)
+* [Creating a flow](https://github.com/MintyTrebor/NodeDSF/wiki/How-to-create-a-simple-alert-flow-with-the-dsfnodes-in-Node-Red)
