@@ -31,3 +31,6 @@ Contains the latest changes to the *Machine Model* sent by DSF. It is only a fra
 
 ### msg.payload.prevModel
 This object holds the last version of the fullModel prior to receiving the latest update from DSF. It is provided to enable comparative functions within your flows.
+
+Important
+Each DSF-Monitor node you deploy creates a new connection to DSF, which consumes additional resources on the SBC. A single Node-Red instance should only require one DSF-Monitor node to be deployed for each DSF instance. The inbuilt 'node-out' and 'node-in' nodes in node-red enable a single DSF-Monitor node to be used in multiple flows.
