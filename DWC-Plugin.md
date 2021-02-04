@@ -1,6 +1,6 @@
 Node-Red has two available solutions for creating user interfaces, the dashboard nodes, and the uibuilder nodes. The dashboard node(s) allows the creation of simple widget based web dashboards, whilst the uibuider node provides a framework for creating your own HTML based interface(s). The NodeDSF plugin is a simple solution for embedding these interfaces within the Duet Web Control.
 
-Download the latest NodeDSF_Plugin.zip from the [releases section](https://github.com/MintyTrebor/NodeDSF/releases), and upload it to DWC through the _**Upload System Files**_ function. Confirm you wish to install the plugin and then navigate to Machine Settings -> Plugins to activate the NodeDSF Plugin.  
+Download the latest NodeDSF_Plugin.zip from the [releases section](https://github.com/MintyTrebor/NodeDSF/releases), and upload it to DWC through the _**Upload System Files**_ function. Confirm you wish to install the plugin and then navigate to `Machine Settings -> Plugins` to activate the NodeDSF Plugin.  
 
 NodeDSF should now appear in the settings section of the DWC side menu.  
 
