@@ -5,6 +5,8 @@ NodeDSF is comprised of two main components, a set of nodes (called dsfnode) for
 
 The dsfnodes are designed to enable connectivity between the [Duet Software Framework](https://github.com/Duet3D/DuetSoftwareFramework) and Node-red to allow users to create their own low-code event based programs, and optionally create simple GUI's which can be embedded within DWC via the NodeDSF plugin.
 
+### New in v1.1 : Now also works with Duet Boards (v2/3) running firmware V3+ directly (see below).
+
 Node-Red has hundreds of nodes available which can allow you to extend the capabilities of your Printer/Machine. See the examples section to see a small collection of working Node-Red examples, including:
 
  - Time-Lapse Video Creation
@@ -23,3 +25,11 @@ When the dsfnodes establish a connection to DSF they receives a full copy of the
 To compliment its primary function, dsfnode provides a set of additional nodes to allow the user to take full advantage of the data provided by DSF. Refer to the [Nodes wiki page](https://github.com/MintyTrebor/NodeDSF/wiki/The-Nodes) to learn how each dsfnode works. 
 
 ![](https://github.com/MintyTrebor/NodeDSF/blob/main/images/NodeDSF.jpg)
+
+## New Duet Mode (v1.1)  
+A new **experimental** mode which enables direct connection to a v2/3 Duet control board with a direct network connection.  (Duet mode has been tested on a Duet v2 ethernet board only)
+  
+Duet mode should work for Duet v2 & v3 boards running wifi/ethernet without an SBC. This mode acquires a subset of the Machine Model using the same commands as DWC, effectively emulating a browser running DWC. It consumes one of the limited DWC user sessions, which can be a maximum of between 2 or 4 - depending on your setup. (NOTE: the NodeDSF plugin is still SBC only].
+
+**IMPORTANT**
+If you are running a non Duet board (eg lpc) with 8266 wifi these are normally limited to 1 user session **max**, so this mode will not operate as expected as there are no free sessions available.
