@@ -1,3 +1,5 @@
+
+
 # DSF-Monitor  
 
 The DSF-Monitor node is the primary node for establishing the connection between Node-Red and DSF.
@@ -6,13 +8,17 @@ Typically only one DSF-Monitor node is required for each *Machine*, when used in
 ![DSF-Monitor](https://github.com/MintyTrebor/NodeDSF/blob/main/images/DSF%20Monitor_Recommended_Use1.png)
 
 ## Setup
-Other than a name, DSF-Monitor has only one parameter:  
-**DSF SBC IP**. Change this to the IP address of the SBC running DSF. If you have installed Node-Red on the same SBC as DSF you may use `localhost`.   
+Other than name, DSF-Monitor has three parameters:  
+* **DSF SBC IP**. Change this to the IP address of the SBC running DSF. If you have installed Node-Red on the same SBC as DSF you may use `localhost`.  
+* **Auto Start**. Check this box to start the monitor node to auto-start polling for information at boot/deployment.  
 
 ![DSF-Monitor Parameters](https://github.com/MintyTrebor/NodeDSF/blob/main/images/DSF%20Monitor_Parameters.png)
   
-It is recommended to connect the output of DSF-Monitor to a Link-Out node (to allow multiple flows to receive the output) , and a Debug Node to help you review & navigate the *Machine Model*.
+It is recommended to connect the output of DSF-Monitor to a Link-Out node (to allow multiple flows to receive the output) , and a Debug Node to help you review & navigate the *Machine Model*.  
 ![Recommended Deployment](https://github.com/MintyTrebor/NodeDSF/blob/main/images/DSF%20Monitor_Recommended_Use2.png)
+## Input
+**Monitor In**  
+The monitor node checks for `payload.monitorState` value of `ON` or `OFF` to start/stop the node from polling DSF/Duet. Useful in scenarios where monitoring is not required 24/7. (EG. control by Start/Stop buttons on a dashboard) 
 
 ## Output  
 DSF-Monitor will output the following msg structure every time it receives an update to the *Machine Model* from DSF.
