@@ -1,3 +1,4 @@
+
 # Nodes  
 NodeDSF has 4 main dsfnodes:
 
@@ -6,4 +7,12 @@ NodeDSF has 4 main dsfnodes:
  - **[DSF-Intercept](https://github.com/MintyTrebor/NodeDSF/wiki/DSF-Intercept)**  -  Watches DSF for special commands embedded within g-code.
  - **[DSF-Command](https://github.com/MintyTrebor/NodeDSF/wiki/DSF-Command)**  -  Sends a g or m code command to DSF.
 
-The dsfnodes also have a config node which is used to store the IP address of the DSF server.
+### DSF-Connector
+Dsfnode also has a config node which is used to store the IP address of the DSF server and set the mode of operation. The three parameters are:
+* **Duet/DSF IP**. Change this to the IP address of the Duet Board or SBC running DSF. If you have installed Node-Red on the same SBC as DSF you may use `localhost`.  
+* **Type**. Select `Duet` or `DSF` depending on the type of system you are connecting to.   
+* **Poll Rate (ms)**.  Polling information update frequency for `Duet` mode.  
+ 
+ ### New Duet Mode (v1.1)  
+A new **experimental** mode which enables direct connection to a v2/3 Duet control board with a direct network connection.  Select **Duet** or **DSF** depending on the type of system you are connecting to. For **Duet** mode You can also set a **Poll Rate** in ms to control how often the monitor node requests an information update from the Duet board (only applies in **Duet** mode).
+
