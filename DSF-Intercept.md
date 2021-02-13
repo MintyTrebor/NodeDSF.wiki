@@ -26,5 +26,5 @@ The node requires the `msg.payload.patchValue` in the incoming msg. The node can
 ## Output
 The node will pass through the original incoming msg object to the "Intercepted" output when triggered, with the following additional objects:  
 
- - `msg.payload.cmdCode` = the value of the matched object.
+ - `msg.dsf.cmdCode` = the value of the matched object.
 
