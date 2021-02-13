@@ -7,8 +7,8 @@ The node requires the `msg.payload.patchValue` in the incoming msg to the "Model
 ### Output
 The node will pass through the original incoming msg object to the "Event Out" output when triggered, with the following additional objects:
 
- - `msg.payload.eventValue` = the value of the matched object.
- - `msg.payload.lastEventValue` = the value of the last matching event.
+ - `msg.dsf.eventValue` = the value of the matched object.
+ - `msg.dsf.lastEventValue` = the value of the last matching event.
 
 ### Configuration
 **Model Path** : Enter the JSON path of the *Machine Model* object to watch for. This is typically in the format `object.object.object`, for example `heat.heaters[0].current` refers to the current Bed Temp, and `state.status` refers to the current machine state. See (LINK TO HOW TO) for further assistance with the *Machine Model*.
