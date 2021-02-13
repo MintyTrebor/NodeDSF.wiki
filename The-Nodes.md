@@ -14,5 +14,7 @@ Dsfnode also has a config node which is used to store the IP address of the DSF 
 * **Poll Rate (ms)**.  Polling information update frequency for `Duet` mode.  
  
  ### New Duet Mode (v1.1)  
-A new **experimental** mode which enables direct connection to a v2/3 Duet control board with a direct network connection.  Select **Duet** or **DSF** depending on the type of system you are connecting to. For **Duet** mode You can also set a **Poll Rate** in ms to control how often the monitor node requests an information update from the Duet board (only applies in **Duet** mode).
+A new **experimental** mode which enables direct connection to a v2/3 Duet control board with a direct network connection.  Select **Duet** or **DSF** depending on the type of system you are connecting to. For **Duet** mode You can also set a **Poll Rate** in ms to control how often the monitor node requests an information update from the Duet board (only applies in **Duet** mode).  
+
+This mode currently delivers a subset of the full machine model to reduce load on the control boards. If there is data you require that is missing please raise an issue and I will see if it can be added.
 
