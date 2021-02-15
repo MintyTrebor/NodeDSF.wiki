@@ -8,7 +8,7 @@ Typically only one DSF-Monitor node is required for each *Machine*, when used in
 ![DSF-Monitor](https://github.com/MintyTrebor/NodeDSF/blob/main/images/DSF%20Monitor_Recommended_Use1.png)
 
 ## Setup
-Other than name, DSF-Monitor has three parameters:  
+Other than name, DSF-Monitor has two parameters:  
 * **DSF SBC IP**. Change this to the IP address of the SBC running DSF. If you have installed Node-Red on the same SBC as DSF you may use `localhost`.  
 * **Auto Start**. Check this box to start the monitor node to auto-start polling for information at boot/deployment.  
 
