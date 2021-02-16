@@ -1,5 +1,3 @@
-# Change Log
-
 ### Node: V1.1
 Added experimental Duet Mode - enabling access to Duet V2&3 boards directly (no SBC required).
 
