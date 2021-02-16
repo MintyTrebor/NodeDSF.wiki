@@ -1,6 +1,7 @@
 [Welcome](https://github.com/MintyTrebor/NodeDSF/wiki)  
 [About NodeDSF](https://github.com/MintyTrebor/NodeDSF/wiki/About)  
 [Requirements](https://github.com/MintyTrebor/NodeDSF/wiki/Requirements)  
+[Change Log](https://github.com/MintyTrebor/NodeDSF/wiki/Change-Log)  
 
 [Installation](https://github.com/MintyTrebor/NodeDSF/wiki/Installation)  
 * [Node-Red](https://github.com/MintyTrebor/NodeDSF/wiki/Installing-Node-Red)
