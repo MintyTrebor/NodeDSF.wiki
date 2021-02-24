@@ -8,4 +8,4 @@ After exploring building some node-red dashboards and writing a python service t
 
 A big shout out to the guys over on [discord](https://discord.com/channels/711873626080804914/800676015776858152), especially @jay_s_uk and @PCR, who helped me get started with RRF on SBC's. They are part of [Team Gloomy](https://teamgloomy.github.io/) and you should check out their project : [RepRapFirmware for LPC and STM32](https://teamgloomy.github.io/). Props also go to the Duet team for their software and insight in creating the Machine Model in the first place, without which NodeDSF would not be possible.
 
-NodeDSF is using many opensource platforms & libraries, written by people much cleverer than me. I am grateful for their continuing efforts, without which this project would have been much harder!
+NodeDSF is using many opensource platforms & libraries, written by people much cleverer than me. I am grateful for their continuing efforts, this project would have been much harder without them!
