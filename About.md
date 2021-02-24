@@ -13,7 +13,7 @@ Node-Red has hundreds of nodes available which can allow you to extend the capab
  - Alerts to email and smart devices.
  - Colour change notifications
 
-If you install Node-Red on the same r-pi as DSF you will also gain access to the GPIO through a set of GPIO nodes (available to download through Node-Red); enabling a easy way to interface physical devices into your environment. Eg - Additional sensors, & switches.   
+If you install Node-Red on the same r-pi as DSF you will also gain access to the GPIO through a set of GPIO nodes (available to download through Node-Red); enabling an easy way to interface physical devices into your environment. Eg - Additional sensors, & switches.   
 
 
 ## How it works
