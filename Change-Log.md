@@ -1,3 +1,6 @@
+### Nodes: V1.1.2  
+Fixed hard crash when user selects wrong mode.  
+
 ### Nodes: V1.1.1  
 Added support for password protected connections (Note: passwords are in clear text as per Duet spec) & improved error handling.  
 
