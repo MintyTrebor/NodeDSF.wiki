@@ -2,7 +2,7 @@
 
 # DSF-Monitor  
 
-The DSF-Monitor node is the primary node for establishing the connection between Node-Red and DSF.
+The DSF-Monitor node is the primary node for establishing the connection between Node-Red and the Duet Control Board (DCB) or DSF.
 
 Typically only one DSF-Monitor node is required for each *Machine*, when used in conjunction with the standard Link-In & Link-Out nodes.
 ![DSF-Monitor](https://github.com/MintyTrebor/NodeDSF/blob/main/images/DSF%20Monitor_Recommended_Use1.png)
