@@ -1,10 +1,13 @@
 # NodeDSF Requirements
 
-## Core Requirements
+### Duet Mode (Note: The NodeDSF DWC plugin is not available in this configuration)
+ - Duet compatible control board running v3+ firmware*
+ - Node-Red
 
- - Duet Software Framework (v3+)- installed on an SBC (eg a R-Pi4) - or - Duet (v2/3) or compatible Control Board*.
+### DSF Mode   
+ - Duet Software Framework (v3+)- installed on an SBC (eg a R-Pi4), plus Duet compatible control board running v3+ firmware.
  - Node-Red.
- - Duet Web Control (if using the optional DWC plugin)**.
+ - Duet Web Control (if using the optional NodeDSF DWC plugin)**.
   
 ***Note**: NodeDSF will not work for Duet implementations which do not support more than one http connection (typically 3rd party boards with a custom esp wifi module are limited in the number of connections they can simultaneously support).  
 
