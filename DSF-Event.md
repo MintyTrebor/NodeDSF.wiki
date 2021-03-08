@@ -2,7 +2,7 @@
 The DSF-Event node watches for changes to a user specified object in the Machine Model. In addition, the node can control the frequency of updates by specifying the minimum time period (in seconds) between changes, and the amount the object's value has changed by (the delta). When a match is found and the conditions are met the node will send a msg to it's "Event Out" output.   
 
 ### Input
-The node requires the `msg.payload.patchValue` in the incoming msg to the "Model In" input.
+The node requires the `msg.payload.patchModel` in the incoming msg to the "Model In" input.
 
 ### Output
 The node will pass through the original incoming msg object to the "Event Out" output when triggered, with the following additional objects:
