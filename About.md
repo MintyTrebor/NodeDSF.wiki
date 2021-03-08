@@ -35,7 +35,7 @@ To compliment the primary function, a set of additional nodes are included to al
 ## DSF vs Duet Mode
 Duet mode enables a direct connection to a v2/3 Duet (or compatible) control board through a network http connection. DSF mode connects to DSF running on an SBC, which is connected to the DCB over SPI (GPIO). **The Duet Web Control NodeDSF plugin can only operate in DSF mode**.  
   
-Duet mode should work for DBC's (or compatible) running Wi-Fi/ethernet without an SBC (*Duet mode has been tested on a Duet v2 ethernet board only*). This mode retrieves a subset of the Machine Model and consumes one of the limited available http user sessions. Some third party control board Wi-Fi configurations are limited to 1 http user session and will not work with Duet mode. 
+Duet mode should work for any DCB (or compatible) running Wi-Fi/ethernet without an SBC (*Duet mode has been tested on a Duet v2 ethernet board only*). This mode retrieves a subset of the Machine Model and consumes one of the limited available http user sessions. Some third party control board Wi-Fi configurations are limited to 1 http user session and will not work with Duet mode. 
 
 **IMPORTANT**
 If you are running a non Duet board (eg lpc) with custom 8266 Wi-Fi these are normally limited to 1 user session **max**, so Duet Mode will not operate as expected as there are no free sessions available.
