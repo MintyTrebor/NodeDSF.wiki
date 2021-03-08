@@ -9,7 +9,7 @@ Typically only one DSF-Monitor node is required for each *Machine*, when used in
 
 ## Setup
 Other than name, DSF-Monitor has two parameters:  
-* **Duet/DSF IP**. Change this to the IP address of the SBC running DSF. If you have installed Node-Red on the same SBC as DSF you may use `localhost`.  
+* **Duet/DSF IP**. Change this to the IP address of the DCB or SBC running DSF. If you have installed Node-Red on the same SBC as DSF you may use `localhost`.  
 * **Auto Start**. Check this box to start the monitor node to auto-start polling for information at boot/deployment.  
 
 ![DSF-Monitor Parameters](https://github.com/MintyTrebor/NodeDSF/blob/main/images/DSF%20Monitor_Parameters.png)
