@@ -1,21 +1,14 @@
-
-
 # DSF-Monitor  
 
-The DSF-Monitor node is the primary node for establishing the connection between Node-Red and the Duet Control Board (DCB) or DSF.
+The DSF-Monitor node is the primary node for establishing the connection between Node-Red and the DCB/DSF.
 
-Typically only one DSF-Monitor node is required for each *Machine*, when used in conjunction with the standard Link-In & Link-Out nodes.
-![DSF-Monitor](https://github.com/MintyTrebor/NodeDSF/blob/main/images/DSF%20Monitor_Recommended_Use1.png)
-
+Typically only one DSF-Monitor node is required for each *Machine*. It is recommended to connect the output of DSF-Monitor to a Link-Out node (to allow multiple flows to receive the output) , and a Debug Node to help you review & navigate the *Machine Model*.  
+![Recommended Deployment](https://github.com/MintyTrebor/NodeDSF/blob/main/images/DSF%20Monitor_Recommended_Use2.png)
 ## Setup
 Other than name, DSF-Monitor has two parameters:  
 * **Duet/DSF IP**. Change this to the IP address of the DCB or SBC running DSF. If you have installed Node-Red on the same SBC as DSF you may use `localhost`.  
 * **Auto Start**. Check this box to start the monitor node to auto-start polling for information at boot/deployment.  
 
-![DSF-Monitor Parameters](https://github.com/MintyTrebor/NodeDSF/blob/main/images/DSF%20Monitor_Parameters.png)
-  
-It is recommended to connect the output of DSF-Monitor to a Link-Out node (to allow multiple flows to receive the output) , and a Debug Node to help you review & navigate the *Machine Model*.  
-![Recommended Deployment](https://github.com/MintyTrebor/NodeDSF/blob/main/images/DSF%20Monitor_Recommended_Use2.png)
 ## Input
 **Monitor In**  
 The monitor node checks for `payload.monitorState` value of `ON` or `OFF` to start/stop the node from polling DSF/Duet. Useful in scenarios where monitoring is not required 24/7. (EG. control by Start/Stop buttons on a dashboard) 
@@ -39,4 +32,4 @@ Contains the latest changes to the *Machine Model* sent by DSF. It is only a fra
 This object holds the last version of the fullModel prior to receiving the latest update from DSF. It is provided to enable comparative functions within your flows.
 
 ## Important  
-Each DSF-Monitor node you deploy creates a new connection to the DCB/DSF, which consumes additional resources on the DCB/SBC. A single Node-Red instance should only require one DSF-Monitor node to be deployed for each DCB/DSF instance. The inbuilt 'node-out' and 'node-in' nodes in node-red enable a single DSF-Monitor node to be used in multiple flows.
+Each DSF-Monitor node you deploy creates a new connection to the DCB/DSF, which consumes additional resources on the DCB/DSF. A single Node-Red instance should only require one DSF-Monitor node to be deployed for each DCB/DSF instance. The inbuilt 'node-out' and 'node-in' nodes in node-red enable a single DSF-Monitor node to be used in multiple flows.
