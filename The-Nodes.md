@@ -2,10 +2,10 @@
 # Nodes  
 NodeDSF has four main dsfnodes and one configuration node:
 
- - **[DSF-Monitor](https://github.com/MintyTrebor/NodeDSF/wiki/Node:-DSF-Monitor)**   -  Connects to and processes the data from DSF.
- - **[DSF-Event](https://github.com/MintyTrebor/NodeDSF/wiki/DSF-Event)**  -  Watches for changes to user defined objects in the data from DSF and triggers events.
- - **[DSF-Intercept](https://github.com/MintyTrebor/NodeDSF/wiki/DSF-Intercept)**  -  Watches DSF for special commands embedded within g-code.
- - **[DSF-Command](https://github.com/MintyTrebor/NodeDSF/wiki/DSF-Command)**  -  Sends a g or m code command to DSF.
+ - **[DSF-Monitor](https://github.com/MintyTrebor/NodeDSF/wiki/Node:-DSF-Monitor)**   -  Connects to and processes the data from DCB/DSF.
+ - **[DSF-Event](https://github.com/MintyTrebor/NodeDSF/wiki/DSF-Event)**  -  Watches for changes to user defined objects in the data from DCB/DSF and triggers events.
+ - **[DSF-Intercept](https://github.com/MintyTrebor/NodeDSF/wiki/DSF-Intercept)**  -  Watches DCB/DSF for special commands embedded within g-code.
+ - **[DSF-Command](https://github.com/MintyTrebor/NodeDSF/wiki/DSF-Command)**  -  Sends a g or m code command to DCB/DSF.
 
 ### DSF-Connector
 This configuration node is used to store the IP address of the DCB/DSF server and set the mode of operation. The four parameters are:
