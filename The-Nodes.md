@@ -8,7 +8,7 @@ NodeDSF has 4 main dsfnodes:
  - **[DSF-Command](https://github.com/MintyTrebor/NodeDSF/wiki/DSF-Command)**  -  Sends a g or m code command to DSF.
 
 ### DSF-Connector
-Dsfnode also has a config node which is used to store the IP address of the DSF server and set the mode of operation. The three parameters are:
+Dsfnode also has a config node which is used to store the IP address of the DSF server and set the mode of operation. The four parameters are:
 * **Duet/DSF IP**. Change this to the IP address of the Duet Board or SBC running DSF. If you have installed Node-Red on the same SBC as DSF you may use `localhost`.  
 * **Type**. Select `Duet` or `DSF` depending on the type of system you are connecting to.   
 * **Poll Rate (ms)**.  Polling information update frequency for `Duet` mode.  
