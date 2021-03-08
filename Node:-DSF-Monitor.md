@@ -9,7 +9,7 @@ Typically only one DSF-Monitor node is required for each *Machine*, when used in
 
 ## Setup
 Other than name, DSF-Monitor has two parameters:  
-* **DSF SBC IP**. Change this to the IP address of the SBC running DSF. If you have installed Node-Red on the same SBC as DSF you may use `localhost`.  
+* **Duet/DSF IP**. Change this to the IP address of the SBC running DSF. If you have installed Node-Red on the same SBC as DSF you may use `localhost`.  
 * **Auto Start**. Check this box to start the monitor node to auto-start polling for information at boot/deployment.  
 
 ![DSF-Monitor Parameters](https://github.com/MintyTrebor/NodeDSF/blob/main/images/DSF%20Monitor_Parameters.png)
@@ -39,4 +39,4 @@ Contains the latest changes to the *Machine Model* sent by DSF. It is only a fra
 This object holds the last version of the fullModel prior to receiving the latest update from DSF. It is provided to enable comparative functions within your flows.
 
 ## Important  
-Each DSF-Monitor node you deploy creates a new connection to DSF, which consumes additional resources on the SBC. A single Node-Red instance should only require one DSF-Monitor node to be deployed for each DSF instance. The inbuilt 'node-out' and 'node-in' nodes in node-red enable a single DSF-Monitor node to be used in multiple flows.
+Each DSF-Monitor node you deploy creates a new connection to the DCB/DSF, which consumes additional resources on the DCB/SBC. A single Node-Red instance should only require one DSF-Monitor node to be deployed for each DCB/DSF instance. The inbuilt 'node-out' and 'node-in' nodes in node-red enable a single DSF-Monitor node to be used in multiple flows.
