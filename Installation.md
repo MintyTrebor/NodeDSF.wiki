@@ -21,9 +21,3 @@ In this setup, NodeDSF will connect to DSF over your network, which will introdu
 The DSF communications protocol requires the receiver (NodeDSF) to acknowledge each information update it receives. DSF will not send further updates until the last update has been acknowledged. 
 
 DSF can send tens of updates a second, so introducing any latency into the *send->acknowledge* cycle **may** result in an update being missed. (Although this behaviour has not been observed when testing NodeDSF over a network)
-
-
-## NodeDSF DWC Plugin
-The plugin provides a way of embedding the node-red dashboards/user interfaces you create within the DWC interface, and provides no additional functionality.
-
-The plugin is entirely optional and is not required to run NodeDSF. However if you wish to use the plugin, then NodeDSF/Node-Red must be running on the same SBC as DSF & DWC.
