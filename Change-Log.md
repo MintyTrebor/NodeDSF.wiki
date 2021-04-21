@@ -1,3 +1,6 @@
+### Plugin: V1(Alpha)  DEPRECIATED
+This optional plugin is now depreciate - use the [BtnCmd](https://github.com/MintyTrebor/BtnCmd) DWC plugin instead. BtnCmd can achieve the same results + more. No further work on this plugin will be made. The NodeDSF nodes will be maintained and updated as normal.
+
 ### Nodes: V1.1.2  
 Fixed hard crash when user selects wrong mode.  
 
