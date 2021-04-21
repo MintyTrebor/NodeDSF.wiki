@@ -1,5 +1,5 @@
 # About NodeDSF
-NodeDSF is comprised of two main components, a set of nodes for [Node-Red](https://nodered.org/), and an optional plugin for [Duet Web Control](https://duet3d.dozuki.com/c/DuetWebControl) (DWC).
+NodeDSF is a set of nodes for [Node-Red](https://nodered.org/).
 
 The NodeDSF Node-Red nodes (called **dsfnodes**) are designed to enable Node-Red to connect to either Duet compatible control boards (DCB), or the [Duet Software Framework](https://github.com/Duet3D/DuetSoftwareFramework) (DSF) running on a Single Board Computer (SBC).
 
