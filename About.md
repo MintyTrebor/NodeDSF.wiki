@@ -9,7 +9,7 @@ Node-Red has hundreds of nodes available which allows you to extend the capabili
  - Alerts to email and smart devices.
  - Colour change notifications
 
-If you install Node-Red on the same r-pi as the DSF you will also gain access to the GPIO; enabling a easy way to interface physical devices into your environment. For example - An emergency stop button, or triggering external control boards (eg filament colour change systems).   
+If you install Node-Red on the same r-pi as the DSF you will also gain access to the GPIO.   
 
 NodeDSF is intended to be used to help tinkerers to build their own event based software extensions. By using NodeDSF within node-red, a user can build simple or complex processes through an 'easy to learn' user interface. NodeDSF **is not** a turn-key plugin system, and whilst users can share the tools they develop (as [flows](https://nodered.org/docs/tutorials/first-flow)), the recipient will always be required to make them work in their own specific environment.
 
