@@ -31,7 +31,7 @@ When the **dsfnodes** establish a connection to the DCB or the DSF, they retriev
 To compliment the primary function, a set of additional nodes are included to allow the user to take full advantage of the data provided by the DCB/DSF. Refer to the [Nodes wiki page](https://github.com/MintyTrebor/NodeDSF/wiki/The-Nodes) to learn how each **dsfnode** works. 
 
 ## DSF vs Duet Mode
-Duet mode enables a direct connection to a v2/3 Duet (or compatible) control board through a network http connection. DSF mode connects to DSF running on an SBC, which is connected to the DCB over SPI (GPIO). **The Duet Web Control NodeDSF plugin can only operate in DSF mode**.  
+Duet mode enables a direct connection to a v2/3 Duet (or compatible) control board through a network http connection. DSF mode connects to DSF running on an SBC, which is connected to the DCB over SPI (GPIO). 
   
 Duet mode should work for any DCB (or compatible) running Wi-Fi/ethernet without an SBC (*Duet mode has been tested on a Duet v2 ethernet board only*). This mode retrieves a subset of the Machine Model and consumes one of the limited available http user sessions. Some third party control board Wi-Fi configurations are limited to 1 http user session and will not work with Duet mode. 
 
