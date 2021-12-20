@@ -1,6 +1,6 @@
 # NodeDSF Requirements
 
-### Duet Mode (Note: The NodeDSF DWC plugin is not available in this configuration)
+### Duet Mode 
  - Duet compatible control board running v3+ firmware*
  - Node-Red
 
