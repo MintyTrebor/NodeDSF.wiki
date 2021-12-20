@@ -15,7 +15,6 @@
 * [DSF-Command](https://github.com/MintyTrebor/NodeDSF/wiki/DSF-Command)  
 
 Flows  
-* Plugin Flows  
 * [Example Flows](https://github.com/MintyTrebor/NodeDSF/wiki/Example-Flows)  
 
 [Help & Guidance](https://github.com/MintyTrebor/NodeDSF/wiki/Help-&-Guidance)
