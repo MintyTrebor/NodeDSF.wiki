@@ -1,4 +1,4 @@
-The [BtnCmd](https://github.com/MintyTrebor/BtnCmd) plugin is a solution for embedding Node-Red web interfaces within the Duet Web Control. Node-Red has two available solutions for creating web interfaces; the dashboard nodes, and the uibuilder nodes. The dashboard node(s) allows the creation of simple widget based web dashboards, whilst the uibuider node provides a framework for creating your own HTML based interface(s). 
+The [BtnCmd](https://github.com/MintyTrebor/BtnCmd) DWC plugin includes a solution for embedding web interfaces within the Duet Web Control UI. Node-Red has two available solutions for creating web interfaces; the dashboard nodes, and the uibuilder nodes. The dashboard node(s) allows the creation of simple widget based web dashboards, whilst the uibuider node provides a framework for creating your own HTML based interface(s). 
 
 ## Installation
 
