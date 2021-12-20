@@ -3,7 +3,7 @@
 ## Node-Red
 If you do not already have Node-Red installed consider the following before deployment:
 
- - Node-Red can be installed anywhere - you only have to install node-red on the same SBC as DSF if you wish to have direct access to the hardware in node-red (eg GPIO), or if you wish to use the NodeDSF DWC plugin.
+ - Node-Red can be installed anywhere - you only have to install node-red on the same SBC as DSF if you wish to have direct access to the sbc hardware in node-red (eg GPIO).
  - NodeDSF should work on any Node-Red implementation providing it has network access to the Duet Board or SBC running DSF.
  
 
