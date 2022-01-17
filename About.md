@@ -24,9 +24,9 @@ The **dsfNodes** have two primary modes of operation depending on how your hardw
 
 ## How it works
 
-DCB's & the DSF allow external programs to connect and receive information updates when the *Machine* changes its state. Duet defines anything operated by a control board a *Machine*, and constructs a [Machine Model](https://duet3d.dozuki.com/Wiki/Object_Model_of_RepRapFirmware) representing the current state of the entire *Machine* and its associated components. Duet compatible control boards also enable access to the Machine Model.
+DCB's & the DSF allow external programs to connect and receive information updates when the *Machine* changes its state. Duet defines anything operated by a control board a *Machine*, and constructs a [Machine Object Model](https://duet3d.dozuki.com/Wiki/Object_Model_of_RepRapFirmware) representing the current state of the entire *Machine* and its associated components. Duet compatible control boards also enable access to the Object Model.
 
-When the **dsfnodes** establish a connection to the DCB or the DSF, they retrieve a copy of the current *Machine Model*, followed by _patches_ to the *Machine Model* each time the DCB/DSF registers a change. Patch updates are fragments of the *Machine Model* containing only the changed or updated data. dsfnode receives these patches and updates the full Machine Model it holds in memory.  This data is then made available for use by any other nodes in Node-Red.
+When the **dsfnodes** establish a connection to the DCB or the DSF, they retrieve a copy of the current *Object Model*, followed by _patches_ to the *Object Model* each time the DCB/DSF registers a change. Patch updates are fragments of the *Object Model* containing only the changed or updated data. dsfnode receives these patches and updates the full Machine Model it holds in memory.  This data is then made available for use by any other nodes in Node-Red.
 
 To compliment the primary function, a set of additional nodes are included to allow the user to take full advantage of the data provided by the DCB/DSF. Refer to the [Nodes wiki page](https://github.com/MintyTrebor/NodeDSF/wiki/The-Nodes) to learn how each **dsfnode** works. 
 
