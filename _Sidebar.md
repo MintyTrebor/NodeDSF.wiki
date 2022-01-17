@@ -5,8 +5,7 @@
 
 [Installation](https://github.com/MintyTrebor/NodeDSF/wiki/Installation)  
 * [Node-Red](https://github.com/MintyTrebor/NodeDSF/wiki/Installing-Node-Red)
-* [Nodes](https://github.com/MintyTrebor/NodeDSF/wiki/Installing-the-Nodes)  
-* [BtnCmd Plugin](https://github.com/MintyTrebor/NodeDSF/wiki/BtnCmd-Plugin)  
+* [Nodes](https://github.com/MintyTrebor/NodeDSF/wiki/Installing-the-Nodes)   
 
 [The Nodes](https://github.com/MintyTrebor/NodeDSF/wiki/The-Nodes)
 * [DSF-Monitor](https://github.com/MintyTrebor/NodeDSF/wiki/Node:-DSF-Monitor)  
