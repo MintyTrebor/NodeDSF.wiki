@@ -11,7 +11,7 @@ The node will pass through the original incoming msg object to the "Event Out" o
  - `msg.dsf.lastEventValue` = the value of the last matching event.
 
 ### Configuration
-**Model Path** : Enter the JSON path of the *Machine Model* object to watch for. This is typically in the format `object.object.object`, for example `heat.heaters[0].current` refers to the current Bed Temp, and `state.status` refers to the current machine state.
+**Model Path** : Enter the JSON path of the *Machine Model* object to watch for. This is typically in the format `object.object.object`, for example `heat.heaters[0].current` or `heat.heaters.0.current` refers to the current Bed Temp, and `state.status` refers to the current machine state.
 
 **Interval (sec's)** : The minimum amount of time between triggering matching events in seconds.
 
