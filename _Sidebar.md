@@ -13,4 +13,4 @@
 * [DSF-Command](https://github.com/MintyTrebor/NodeDSF/wiki/DSF-Command)  
 
 [Help & Guidance](https://github.com/MintyTrebor/NodeDSF/wiki/Help-&-Guidance)
-* [Creating a flow](https://github.com/MintyTrebor/NodeDSF/wiki/How-to-create-a-simple-alert-flow-with-the-dsfnodes-in-Node-Red)
+
