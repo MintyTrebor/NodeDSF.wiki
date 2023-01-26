@@ -35,7 +35,11 @@ This object always holds a copy of the full *Machine Model* which is always up-t
 Contains the latest changes to the *Machine Model* sent by DSF. It is only a fragment of the full *Machine Model* containing the data that has changed. The patchModel has already been merged into the fullModel object.
 
 ### msg.payload.prevModel
-This object holds the last version of the fullModel prior to receiving the latest update from DSF. It is provided to enable comparative functions within your flows.
-
+This object holds the last version of the fullModel prior to receiving the latest update from DSF. It is provided to enable comparative functions within your flows.  
+  
+## RRF Messaging  
+The text of M117 messages is located in state.displayMessage.  
+The text of M118 and other console messages (errors etc) is located in state.consoleMessage.  
+  
 ## Important  
 Each DSF-Monitor node you deploy creates a new connection to the DCB/DSF, which consumes additional resources on the DCB/DSF. A single Node-Red instance should only require one DSF-Monitor node to be deployed for each DCB/DSF instance. The inbuilt 'node-out' and 'node-in' nodes in node-red enable a single DSF-Monitor node to be used in multiple flows.
