@@ -2,7 +2,7 @@
 
 The DSF-Monitor node is the primary node for establishing the connection between Node-Red and the DCB/DSF.
 
-Typically only one DSF-Monitor node is required for each *Machine*. It is recommended to connect the output of DSF-Monitor to a Link-Out node (to allow multiple flows to receive the output) , and a Debug Node to help you review & navigate the *Machine Model*.  
+Typically only one DSF-Monitor node is required for each *Machine*. It is recommended to connect the output of DSF-Monitor to a Link-Out node (to allow multiple flows to receive the output) , and a Debug Node to help you review & navigate the *Object Model*.  
 ![Recommended Deployment](https://github.com/MintyTrebor/NodeDSF/blob/main/images/DSF%20Monitor_Recommended_Use2.png)
 ## Setup
 Other than name, DSF-Monitor has two parameters:  
@@ -31,7 +31,7 @@ The combination of objects provides, the complete current state of the *machine*
 ### msg.payload.fullModel
 This object always holds a copy of the full *Machine Model* which is always up-to date with the latest information. 
 
-### msg.payload.pacthModel
+### msg.payload.patchModel
 Contains the latest changes to the *Machine Model* sent by DSF. It is only a fragment of the full *Machine Model* containing the data that has changed. The patchModel has already been merged into the fullModel object.
 
 ### msg.payload.prevModel
