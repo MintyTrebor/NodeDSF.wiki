@@ -1,6 +1,7 @@
-Please follow [these instructions](https://nodered.org/docs/getting-started/raspberrypi) from node-red (using the recommend settings on a r-pi running Raspbian - if installing on a r-pi). You must be in your home folder (eg. `/home/pi/`) before running these commands. The instructions below are offered as a guide - if you have installation issues with node-red or any of the additional nodes please refer to [the node-red website](https://nodered.org/) for support.
+Please follow [these instructions](https://nodered.org/docs/getting-started/raspberrypi) from node-red (using the recommend settings on a r-pi running Raspbian - if installing on a r-pi). You must be in your home folder (eg. `/home/pi/`) before running these commands. The instructions below are offered as a guide - if you have installation issues with node-red or any of the additional nodes please refer to [the node-red website](https://nodered.org/) for support.  
+### NOTE: NodeDSF requires node-red with node.js >= v18. If installing node-red under docker be sure to use the right docker tag to get the correct version with node.js >= 18.
 
-Once installed enter the below commands to enable auto-start at boot, and to install some additional nodes which are useful for NodeDSF.
+Once installed enter the below commands to enable auto-start at boot.
 ```
 sudo systemctl enable nodered.service
 ```
@@ -10,15 +11,7 @@ sudo systemctl start nodered
 ```
 cd .node-red
 ```
-```
-npm install node-red-contrib-uibuilder
-```
-```
-npm install node-red-dashboard
-```
-```
-npm install node-red-contrib-fs-ops
-```
+  
 The next set of actions will add a setting to node-red to enable storage persistence - which is a way of retaining values through a reboot by allowing them to be stored in a file. (This is used by some of the NodeDSF examples; eg. to store file paths for the Time-lapse).
 ```
 sudo nano settings.js
