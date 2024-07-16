@@ -13,7 +13,7 @@ EG. The command `M291 R"NRCMD" P"Colour Change"` would require DSF-Intercept to 
 **Command Identifier:** `NRCMD`  
 **Command Code:** `Colour Change`  
 
-It is possible for Node-Red to automatically acknowledge receipt of the command by issuing the appropriate M292 command using the **DSF-Command** node. Please refer to the [Duet g-code page](https://duet3d.dozuki.com/Wiki/Gcode#Section_M291_Display_message_and_optionally_wait_for_response) for the full details on how both these commands can be used.
+It is possible for Node-Red to automatically acknowledge receipt of the command by issuing the appropriate M292 command using the **DSF-Command** node. Please refer to the [Duet g-code page](https://docs.duet3d.com/User_manual/Reference/Gcodes#m292-acknowledge-blocking-message) for the full details on how both these commands can be used.
 
 ## Configuration
 **Command Identifier:** The M291 R"###" value  
